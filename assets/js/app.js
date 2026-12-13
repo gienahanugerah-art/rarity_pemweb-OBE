@@ -160,7 +160,7 @@
 
     if (filterValue === "all" || !categoryDetails[filterValue]) {
       detailPanel.classList.add("is-hidden");
-      detailCardsGrid.innerHTML = "";
+      detailCardsGrid.textContent = "";
       return;
     }
 
@@ -169,7 +169,7 @@
     if (detailTitle) detailTitle.textContent = info.title;
     if (detailDesc) detailDesc.textContent = info.desc;
 
-    detailCardsGrid.innerHTML = info.items
+    detailCardsGrid.textContent = info.items
       .map(
         (item) => `
           <div class="detail-mini-card">
@@ -233,7 +233,7 @@
       (recommendations[undertone] && recommendations[undertone][finish]) ||
       recommendations.Warm["Satin Glow"];
 
-    summaryText.innerHTML =
+    summaryText.textContent =
       `<strong>${undertone} + ${finish}</strong> &rarr; Look pilihan: ` +
       `<strong>${rec.look}</strong> (${rec.note})`;
     selectLookByName(rec.look);
