@@ -3,6 +3,7 @@ declare(strict_types=1);
 
 require_once dirname(__DIR__) . '/config/database.php';
 require_once dirname(__DIR__) . '/src/auth.php';
+require_once dirname(__DIR__) . '/src/csrf.php';
 header('Content-Type: application/json; charset=utf-8');
 
 try {
@@ -147,6 +148,7 @@ try {
     // 2. Handle Method POST (Menambah data baru dengan validasi)
     if ($method === 'POST') {
         requireRole(['admin', 'petugas']); // hanya admin & petugas[cite: 28, 31]
+        requireCsrf();
 
         try {
             $payload = json_decode(
@@ -223,6 +225,7 @@ try {
     // 3. Handle Method PUT & PATCH (Update data berdasarkan ID tervalidasi)
     if ($method === 'PUT' || $method === 'PATCH') {
         requireRole(['admin', 'petugas']); // hanya admin & petugas[cite: 28, 31]
+        requireCsrf();
 
         $rawId = $_GET['id'] ?? null;
         $id = filter_var($rawId, FILTER_VALIDATE_INT, ['options' => ['min_range' => 1]]);
@@ -346,6 +349,7 @@ try {
     // 4. Handle Method DELETE (Hapus data dengan pemeriksaan existence)
     if ($method === 'DELETE') {
         requireRole(['admin']); // hanya admin[cite: 28, 31]
+        requireCsrf();
 
         $rawId = $_GET['id'] ?? null;
         $id = filter_var($rawId, FILTER_VALIDATE_INT, ['options' => ['min_range' => 1]]);
