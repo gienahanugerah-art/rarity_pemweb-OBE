@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Go Find Your MUA — Beauty Blueprint &amp; Booking MUA Tarakan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,700;1,700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link">Loncat ke Konten Utama</a>
+
+  <header class="site-header">
+    <nav class="navbar" aria-label="Navigasi Utama">
+      <div class="brand-lockup">
+        <img
+          src="assets/img/logo-mua.png"
+          alt="Logo Go Find Your MUA"
+          class="brand-logo"
+        />
+        <div class="brand-text">
+          <a href="#top" data-tab="hero" class="brand">GO FIND YOUR MUA</a>
+          <span class="brand-sub">FACE &amp; LOOK ARCHI/TECH &bull; TARAKAN</span>
+        </div>
+      </div>
+
+      <ul class="nav-links" role="tablist" aria-label="Menu Dashboard">
+        <li><a href="#beranda" data-tab="beranda" class="is-active-tab">Beranda</a></li>
+        <li><a href="#blueprint" data-tab="blueprint">Beauty Blueprint</a></li>
+        <li><a href="#looks" data-tab="looks">Makeup Looks</a></li>
+        <li><a href="#mua" data-tab="mua">Daftar MUA</a></li>
+        <li><a href="#cara-booking" data-tab="cara-booking">Alur</a></li>
+        <li><a href="#booking" data-tab="booking">Booking</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="admin.php" class="nav-action-btn admin-mini-link">login admin</a>
+        <button
+          type="button"
+          id="theme-toggle"
+          class="nav-action-btn theme-btn"
+          aria-pressed="false"
+          aria-label="Ganti tema gelap atau terang"
+          onclick="togglePageTheme()"
+        >
+          <span class="theme-icon" aria-hidden="true">🌙</span>
+          <span class="theme-label">Mode Gelap</span>
+        </button>
+        <a href="#booking" data-tab="booking" class="nav-action-btn nav-cta">Book Now</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section id="beranda" data-dashboard-panel="beranda" class="hero dash-panel is-active">
+      <p class="hero-kicker">BECOME A MASTER OF YOUR SHADE &amp; MAKEUP PLACEMENT</p>
+      <h1>GO FIND YOUR <span>MUA ARCHI/TECH</span></h1>
+      <div class="hero-ribbon">
+        Get Your <strong>Personalized Beauty Blueprint</strong> &amp; Recommended Make Up Look in Tarakan
+      </div>
+
+      <div class="hero-showcase">
+        <div class="hero-mua-card">
+          <div class="mua-frame">
+            <img
+              src="assets/img/hero-mua.jpg"
+              alt="Potret Make Up Artist di Tarakan"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';"
+            />
+            <div class="mua-placeholder" style="display:none;">MUA TARAKAN</div>
+          </div>
+          <p class="mua-caption">KURASI MUA &amp; BEAUTY STUDIO TARAKAN</p>
+        </div>
+
+        <div class="hero-blueprint-box">
+          <div class="blueprint-top">
+            <div>
+              <span class="mini-tag">BEAUTY BLUEPRINT</span>
+              <h2>Your quick guide to match shade, look &amp; MUA</h2>
+              <p>
+                Cocokkan <em>undertone</em> kulit, pilih gaya riasan favorit, dan ajukan jadwal MUA
+                di Tarakan lewat panel menu yang terpisah rapi.
+              </p>
+            </div>
+            <span class="sticker-badge">FREE GUIDE*</span>
+          </div>
+
+          <div class="hero-cta-row">
+            <a href="#blueprint" data-tab="blueprint" class="btn-pink">Mulai Beauty Blueprint</a>
+            <a href="#looks" data-tab="looks" class="btn-dark">Eksplor 8 Makeup Looks</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pink-banner-strip">
+        <span class="banner-pill">TARAKAN EDITION &bull; OPEN BOOKING</span>
+        <p>
+          Konsultasi <em>shade</em> &amp; tipe acara (Wisuda, Lamaran, Akad, Party) langsung
+          terhubung ke form reservasi.
+        </p>
+        <a href="#booking" data-tab="booking" class="strip-link">Isi Form &rarr;</a>
+      </div>
+    </section>
+
+    <section id="blueprint" data-dashboard-panel="blueprint" class="section dash-panel">
+      <div class="section-heading center">
+        <span class="eyebrow">Personalized Beauty Blueprint</span>
+        <h2>3 Langkah Kenali Shade &amp; Arah Riasanmu</h2>
+        <p class="section-sub">
+          Pilih karakteristik kulitmu di bawah ini untuk menyusun rekomendasi <em>look</em> dan MUA
+          secara otomatis.
+        </p>
+      </div>
+
+      <div class="three-cards">
+        <article class="poster-card">
+          <div class="poster-card-head">
+            <h3>Complexion &amp; Shade Finder</h3>
+            <p>Cocokkan <em>undertone</em> dan hasil akhir kulit agar riasan tampak natural dan tahan lama.</p>
+          </div>
+          <div class="poster-card-visual v-shade">
+            <img src="assets/img/shade.jpg" alt="" onerror="this.remove();" />
+            <span>SHADE MATCH</span>
+          </div>
+        </article>
+
+        <article class="poster-card">
+          <div class="poster-card-head">
+            <h3>Facial Feature Placement</h3>
+            <p>Panduan penempatan <em>blush</em>, <em>contour</em>, alis, dan lipstik sesuai karakter acaramu.</p>
+          </div>
+          <div class="poster-card-visual v-placement">
+            <img src="assets/img/placement.jpg" alt="" onerror="this.remove();" />
+            <span>BROW &bull; BLUSH &bull; LIPS</span>
+          </div>
+        </article>
+
+        <article class="poster-card">
+          <div class="poster-card-head">
+            <h3>Personalized Beauty Blueprint</h3>
+            <p>Ringkasan pilihan <em>undertone</em>, <em>look</em>, dan MUA mitra Tarakan siap dibawa ke booking.</p>
+          </div>
+          <div class="poster-card-visual v-blueprint">
+            <img src="assets/img/blueprint.jpg" alt="" onerror="this.remove();" />
+            <span>BLUEPRINT SUMMARY</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="finder-panel" role="region" aria-label="Kalkulator Rekomendasi Shade dan Look">
+        <div class="finder-controls">
+          <div class="form-group">
+            <label for="undertone-select">Undertone Kulit</label>
+            <select id="undertone-select">
+              <option value="Warm">Warm (Kuning Langsat / Sawo / Golden)</option>
+              <option value="Neutral">Neutral (Seimbang / Fleksibel)</option>
+              <option value="Cool">Cool (Pink / Rosy Undertone)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="finish-select">Hasil Akhir (Finish) Diinginkan</label>
+            <select id="finish-select">
+              <option value="Satin Glow">Satin Glow (Halus &amp; Sehat)</option>
+              <option value="Dewy Fresh">Dewy Fresh (Segar &amp; Bercahaya)</option>
+              <option value="Soft Matte">Soft Matte (Tahan Lama / Acara Outdoor)</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="blueprint-output" class="blueprint-result" aria-live="polite">
+          <div>
+            <span class="result-label">REKOMENDASI BLUEPRINT AKTIF</span>
+            <p id="blueprint-summary-text">
+              <strong>Warm + Satin Glow</strong> &rarr; Look pilihan: <strong>Clean Girl</strong>
+              (Brows disisir natural, blush tinggi di pipi, glossy lips.)
+            </p>
+          </div>
+          <button type="button" id="apply-blueprint-btn" class="btn-pink btn-sm">
+            Terapkan ke Form Booking
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="looks" data-dashboard-panel="looks" class="section looks-section dash-panel">
+      <div class="section-heading center">
+        <span class="eyebrow">Look &amp; Placement Library</span>
+        <h2>Pilih Gaya Makeup Look Favoritmu</h2>
+        <p class="section-sub">
+          Klik salah satu gaya riasan di bawah ini untuk melihat catatan <em>placement</em> dan
+          menautkannya ke booking.
+        </p>
+      </div>
+
+      <div id="looks-strip" class="looks-strip">
+        <button type="button" class="look-tile active" data-look="Clean Girl" data-placement="Brows disisir natural, blush tinggi di pipi, glossy lips">
+          <span class="look-swatch sw-1">
+            <img src="assets/img/looks/clean-girl.jpg" alt="" onerror="this.remove();" />
+            <span>CG</span>
+          </span>
+          <span class="look-name">Clean Girl</span>
+        </button>
+
+        <button type="button" class="look-tile" data-look="Douyin" data-placement="Soft shimmer kelopak, aegyo-sal lembut, lip gradient">
+          <span class="look-swatch sw-2">
+            <img src="assets/img/looks/douyin.jpg" alt="" onerror="this.remove();" />
+            <span>DY</span>
+          </span>
+          <span class="look-name">Douyin</span>
+        </button>
+
+        <button type="button" class="look-tile" data-look="Latina" data-placement="Sculpted bronzer, winged liner tegas, lip liner berdimensi">
+          <span class="look-swatch sw-3">
+            <img src="assets/img/looks/latina.jpg" alt="" onerror="this.remove();" />
+            <span>LT</span>
+          </span>
+          <span class="look-name">Latina</span>
+        </button>
+
+        <button type="button" class="look-tile" data-look="Soft Glam" data-placement="Eyeshadow warm taupe, bulu mata bertahap, satin cheek">
+          <span class="look-swatch sw-4">
+            <img src="assets/img/looks/soft-glam.jpg" alt="" onerror="this.remove();" />
+            <span>SG</span>
+          </span>
+          <span class="look-name">Soft Glam</span>
+        </button>
+
+        <button type="button" class="look-tile" data-look="Editorial" data-placement="High-fashion placement, tekstur unik, statement detail">
+          <span class="look-swatch sw-5">
+            <img src="assets/img/looks/editorial.jpg" alt="" onerror="this.remove();" />
+            <span>ED</span>
+          </span>
+          <span class="look-name">Editorial</span>
+        </button>
+
+        <button type="button" class="look-tile" data-look="Thai" data-placement="Alis rapi terdefinisi, matte skin, bulu mata lentik">
+          <span class="look-swatch sw-6">
+            <img src="assets/img/looks/thai.jpg" alt="" onerror="this.remove();" />
+            <span>TH</span>
+          </span>
+          <span class="look-name">Thai</span>
+        </button>
+
+        <button type="button" class="look-tile" data-look="Y2K" data-placement="Frosted highlight, eyeliner tipis, lip gloss berkilau">
+          <span class="look-swatch sw-7">
+            <img src="assets/img/looks/y2k.jpg" alt="" onerror="this.remove();" />
+            <span>Y2</span>
+          </span>
+          <span class="look-name">Y2K</span>
+        </button>
+
+        <button type="button" class="look-tile" data-look="Korean" data-placement="Satin complexion, straight brow, peach/rose tint">
+          <span class="look-swatch sw-8">
+            <img src="assets/img/looks/korean.jpg" alt="" onerror="this.remove();" />
+            <span>KR</span>
+          </span>
+          <span class="look-name">Korean</span>
+        </button>
+      </div>
+
+      <div id="look-detail-box" class="look-detail-box" aria-live="polite">
+        <p>
+          <strong>Look Terpilih: <span id="active-look-name">Clean Girl</span></strong> &mdash;
+          <span id="active-look-placement">Brows disisir natural, blush tinggi di pipi, glossy lips.</span>
+        </p>
+      </div>
+    </section>
+
+    <section id="mua" data-dashboard-panel="mua" class="section dash-panel">
+      <div class="section-heading center">
+        <span class="eyebrow">Mitra &amp; Artist Tarakan</span>
+        <h2>Daftar MUA Mitra</h2>
+        <p class="section-sub">
+          Filter MUA berdasarkan fokus layanan, lalu klik pilih MUA untuk langsung membuka Instagram-nya.
+        </p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="Filter MUA">
+        <button type="button" class="filter-chip active" data-filter="all">Semua MUA</button>
+        <button type="button" class="filter-chip" data-filter="bridal">Wisuda &amp; Akad</button>
+        <button type="button" class="filter-chip" data-filter="glam">Glam &amp; Party</button>
+        <button type="button" class="filter-chip" data-filter="editorial">Editorial &amp; Photoshoot</button>
+      </div>
+
+      <div id="category-detail-panel" class="category-detail-panel is-hidden" aria-live="polite">
+        <div class="category-detail-header">
+          <div>
+            <span id="category-detail-badge" class="category-detail-badge">KATEGORI</span>
+            <h3 id="category-detail-title">Detail Layanan</h3>
+            <p id="category-detail-desc">Ringkasan paket dan gaya riasan untuk kategori ini.</p>
+          </div>
+          <button type="button" id="reset-filter-btn" class="reset-filter-btn">Tampilkan Semua</button>
+        </div>
+        <div id="category-cards-detail" class="category-detail-grid"></div>
+      </div>
+
+      <div id="mua-list" class="mua-grid">
+        <article class="mua-card" data-category="bridal">
+          <div class="card-media media-soft-rose">
+            <img src="assets/img/mua-1.jpg" alt="Hasil riasan Makeup By Radin" onerror="this.remove();" />
+            <span class="card-badge">WISUDA &bull; LAMARAN &bull; AKAD</span>
+          </div>
+          <div class="card-body">
+            <h3>Makeup By Radin</h3>
+            <p class="spec">Spesialis: Wisuda, Lamaran &amp; Akad (Soft Glam &amp; Korean)</p>
+            <p class="location">Lokasi: Tarakan &bull; @makeupby.radin</p>
+            <div class="card-actions">
+              <a
+                href="https://www.instagram.com/makeupby.radin/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="card-link"
+                data-select-mua="Makeup By Radin"
+              >
+                Pilih MUA Ini (IG) &nearr;
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="mua-card" data-category="glam">
+          <div class="card-media media-blush-sand">
+            <img src="assets/img/mua-2.jpg" alt="Hasil riasan Sarlina Makeup" onerror="this.remove();" />
+            <span class="card-badge">SOFT GLAM &bull; PARTY</span>
+          </div>
+          <div class="card-body">
+            <h3>Sarlina Makeup</h3>
+            <p class="spec">Spesialis: Soft Glam, Party &amp; Photoshoot (Clean Girl &amp; Latina)</p>
+            <p class="location">Lokasi: Tarakan &bull; @sarlina_makeup</p>
+            <div class="card-actions">
+              <a
+                href="https://www.instagram.com/sarlina_makeup/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="card-link"
+                data-select-mua="Sarlina Makeup"
+              >
+                Pilih MUA Ini (IG) &nearr;
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="mua-card" data-category="editorial">
+          <div class="card-media media-mauve-mist">
+            <img src="assets/img/mua-3.jpg" alt="Hasil riasan Makeup By Safira" onerror="this.remove();" />
+            <span class="card-badge">EDITORIAL &bull; EVENT</span>
+          </div>
+          <div class="card-body">
+            <h3>Makeup By Safira</h3>
+            <p class="spec">Spesialis: Editorial, Photoshoot &amp; Event (Douyin &amp; Y2K)</p>
+            <p class="location">Lokasi: Tarakan &bull; @makeup_bysafiraa</p>
+            <div class="card-actions">
+              <a
+                href="https://www.instagram.com/makeup_bysafiraa/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="card-link"
+                data-select-mua="Makeup By Safira"
+              >
+                Pilih MUA Ini (IG) &nearr;
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <div data-dashboard-panel="cara-booking" class="dash-panel">
+      <section id="cara-booking" class="section editorial-band">
+        <div class="section-heading">
+          <span class="eyebrow">Alur Reservasi</span>
+          <h2>Cara Booking &amp; Konfirmasi</h2>
+        </div>
+        <ol class="steps-list">
+          <li>
+            <strong>Bangun Beauty Blueprint</strong>
+            <span>Pilih <em>undertone</em>, gaya <em>look</em>, dan MUA mitra di Tarakan yang sesuai kebutuhanmu.</span>
+          </li>
+          <li>
+            <strong>Cek Portofolio &amp; Isi Form</strong>
+            <span>Buka Instagram MUA pilihanmu, lalu lengkapi tanggal acara, tipe makeup, bukti DP, dan catatan.</span>
+          </li>
+          <li>
+            <strong>Konfirmasi Jadwal &amp; DP</strong>
+            <span>Kirim formulir untuk mengajukan reservasi jadwal riasanmu.</span>
+          </li>
+        </ol>
+      </section>
+
+      <section id="testimoni" class="section">
+        <div class="section-heading center">
+          <span class="eyebrow">Cerita Klien</span>
+          <h2>Testimoni Klien</h2>
+        </div>
+        <div id="testimonial-list" class="testimonial-grid">
+          <blockquote class="testimonial-card">
+            <p>"Hasil makeup-nya awet seharian dan proses booking-nya gampang banget."</p>
+            <footer>&mdash; Klien Wisuda Tarakan</footer>
+          </blockquote>
+          <blockquote class="testimonial-card">
+            <p>"Look-nya halus, sesuai request acara lamaran, dan gampang cek portofolionya dulu."</p>
+            <footer>&mdash; Klien Lamaran Tarakan</footer>
+          </blockquote>
+          <blockquote class="testimonial-card">
+            <p>"Praktis banget bisa cek pilihan look dan MUA di Tarakan dalam satu halaman sebelum booking."</p>
+            <footer>&mdash; Klien Photoshoot Tarakan</footer>
+          </blockquote>
+        </div>
+      </section>
+    </div>
+
+    <section id="booking" data-dashboard-panel="booking" class="section booking-section dash-panel">
+      <div class="section-heading center">
+        <span class="eyebrow">Reservasi Jadwal</span>
+        <h2>Formulir Booking MUA</h2>
+        <p class="section-sub">Lengkapi data di bawah ini untuk mengajukan jadwal riasanmu.</p>
+      </div>
+
+      <form id="booking-form" action="#" method="post" enctype="multipart/form-data" novalidate>
+        <div class="form-group">
+          <label for="nama">Nama Lengkap</label>
+          <input type="text" id="nama" name="nama" required placeholder="Masukkan nama lengkap" />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required placeholder="nama@email.com" />
+        </div>
+
+        <div class="form-group">
+          <label for="telepon">Nomor Telepon / WhatsApp</label>
+          <input type="tel" id="telepon" name="telepon" required placeholder="08xxxxxxxxxx" />
+        </div>
+
+        <div class="form-group">
+          <label for="pilihan_mua">Pilihan MUA</label>
+          <select id="pilihan_mua" name="pilihan_mua" required>
+            <option value="">-- Pilih MUA --</option>
+            <option value="Makeup By Radin">Makeup By Radin</option>
+            <option value="Sarlina Makeup">Sarlina Makeup</option>
+            <option value="Makeup By Safira">Makeup By Safira</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="tipe_makeup">Tipe Makeup &amp; Look</label>
+          <select id="tipe_makeup" name="tipe_makeup" required>
+            <option value="">-- Pilih Tipe Makeup --</option>
+            <option value="Wisuda">Wisuda</option>
+            <option value="Lamaran / Tunangan">Lamaran / Tunangan</option>
+            <option value="Pernikahan / Akad">Pernikahan / Akad</option>
+            <option value="Party / Photoshoot">Party / Photoshoot</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="tanggal_acara">Tanggal Acara</label>
+          <input type="date" id="tanggal_acara" name="tanggal_acara" required />
+        </div>
+
+        <div class="form-group">
+          <label for="bukti_dp">Bukti DP</label>
+          <input type="file" id="bukti_dp" name="bukti_dp" accept="image/*" />
+        </div>
+
+        <div class="form-group form-full">
+          <label for="catatan">Catatan Tambahan &amp; Beauty Blueprint</label>
+          <textarea
+            id="catatan"
+            name="catatan"
+            rows="4"
+            placeholder="Tulis lokasi acara, jam siap, atau request khusus..."
+          ></textarea>
+        </div>
+
+        <div class="form-actions form-full">
+          <button type="submit" class="btn-submit">Kirim Booking</button>
+        </div>
+      </form>
+      <div id="booking-status" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-strip">
+      <p>
+        <strong>Go Find Your MUA &mdash; Tarakan</strong> &bull; Pilih gaya look, cek Instagram MUA
+        mitra, lalu ajukan jadwal riasanmu lewat formulir booking.
+      </p>
+      <a href="#booking" data-tab="booking" class="footer-btn">Ke Form Booking</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const STORAGE_KEY = "gfym_theme";
+      const root = document.documentElement;
+
+      function syncThemeButton(theme) {
+        const btn = document.getElementById("theme-toggle");
+        if (!btn) return;
+        const isDark = theme === "dark";
+        btn.setAttribute("aria-pressed", String(isDark));
+        const iconEl = btn.querySelector(".theme-icon");
+        const labelEl = btn.querySelector(".theme-label");
+        if (iconEl) iconEl.textContent = isDark ? "☀️" : "🌙";
+        if (labelEl) labelEl.textContent = isDark ? "Mode Terang" : "Mode Gelap";
+      }
+
+      window.togglePageTheme = function () {
+        const current = root.getAttribute("data-theme") === "dark" ? "dark" : "light";
+        const next = current === "dark" ? "light" : "dark";
+        root.setAttribute("data-theme", next);
+        document.body.setAttribute("data-theme", next);
+        try {
+          localStorage.setItem(STORAGE_KEY, next);
+        } catch (e) {}
+        syncThemeButton(next);
+      };
+
+      let initial = "light";
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved === "dark" || saved === "light") initial = saved;
+      } catch (e) {}
+      root.setAttribute("data-theme", initial);
+      document.body.setAttribute("data-theme", initial);
+      syncThemeButton(initial);
+    })();
+  </script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

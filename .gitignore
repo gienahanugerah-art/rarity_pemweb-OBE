@@ -1,0 +1,16 @@
+.env
+/vendor/
+/uploads/
+/database/seed_user.php
+
+# Temporary security and testing scripts
+/reset_*.php
+/cek_*.php
+/buat_*.php
+
+# Local log files
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
