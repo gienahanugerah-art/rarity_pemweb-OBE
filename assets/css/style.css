@@ -14,9 +14,9 @@ body[data-theme="light"] {
   --header-glass: rgba(255, 255, 255, 0.82);
 
   --ink: #181517;
-  --ink-muted: #5C5559;
-  --pink: #E61978;
-  --pink-deep: #B50E5B;
+  --ink-muted: #524B4F;
+  --pink: #D1126B;
+  --pink-deep: #A60B53;
   --pink-soft: #F9C6DE;
   --dark-bar: #121012;
   --dark-bar-text: #FFFFFF;
@@ -191,10 +191,10 @@ textarea:focus-visible {
 }
 
 .brand-sub {
-  font-size: 0.64rem;
+  font-size: 0.68rem;
   font-weight: 700;
   letter-spacing: 0.1em;
-  color: var(--pink);
+  color: var(--pink-deep);
 }
 
 .nav-links {
@@ -383,11 +383,11 @@ main {
 
 .mua-caption {
   margin: 0;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.08em;
   text-align: center;
-  color: var(--pink);
+  color: var(--pink-deep);
 }
 
 .hero-blueprint-box {
@@ -411,10 +411,10 @@ main {
 
 .mini-tag {
   display: inline-block;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.12em;
-  color: var(--pink);
+  color: var(--pink-deep);
 }
 
 .hero-blueprint-box h2 {

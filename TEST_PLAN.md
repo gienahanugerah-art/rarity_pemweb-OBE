@@ -1,0 +1,21 @@
+# TEST_PLAN.md — Go Find Your MUA
+Rencana pengujian Pertemuan 14. Dijalankan di Laragon 5 (http://localhost/pemweb-obe/).
+
+| ID | Kategori | Skenario | Prasyarat | Langkah | Hasil Diharapkan | Hasil Nyata | Status | Bukti |
+|---|---|---|---|---|---|---|---|---|
+| TC-01 | Login/Autentikasi | Login dengan akun admin valid | Akun admin@mua.local tersedia | POST /api/login.php dengan email+password benar | 200 OK + data profil + csrf_token | 200 OK + data profil tampil (sesi aktif via cookie) | Lulus | Screenshot Thunder Client |
+| TC-02 | Login/Autentikasi | Login dengan password salah | - | POST /api/login.php, password diganti salah | 401 + pesan generik "Email atau password salah" | 401 Unauthorized + pesan generik "Email atau password salah" | Lulus | Screenshot Thunder Client |
+| TC-03 | Login/Autentikasi | Login dengan email tidak terdaftar | - | POST /api/login.php, email acak | 401 + pesan generik yang SAMA seperti TC-02 (tidak bocor info) | 401 Unauthorized + pesan generik sama (53 Bytes, tidak bocor info akun) | Lulus | Screenshot Thunder Client |
+| TC-04 | Peran/Hak Akses | Viewer mencoba DELETE | Login sebagai viewer | DELETE /api/alats.php?id=1 | 403 Forbidden "Akses ditolak" | 403 Forbidden + pesan "Akses ditolak" (50 Bytes) | Lulus | Screenshot Thunder Client |
+| TC-05 | Peran/Hak Akses | Anonymous akses endpoint terproteksi | Belum login/sudah logout | GET /api/me.php | 401 Unauthorized "Silakan login" | 401 Unauthorized + pesan "Silakan login" (41 Bytes) | Lulus | Screenshot Thunder Client |
+| TC-06 | CRUD | Create data alat (petugas) | Login sebagai petugas, bawa csrf_token | POST /api/alats.php data valid | 201 Created | 201 Created + data baru tersimpan (id: 2) | Lulus | Screenshot Thunder Client |
+| TC-07 | CRUD | Read daftar alat | - | GET /api/alats.php | 200 OK + array data | 200 OK + array data alat & metadata pagination tampil | Lulus | Screenshot Thunder Client |
+| TC-13 | Data Kosong/Not Found | Update ID tidak ada | Login petugas, csrf_token | PUT /api/alats.php?id=9999 | 404 Not Found | 404 Not Found + pesan "Data alat tidak ditemukan" | Lulus | Screenshot Thunder Client |
+| TC-09 | CRUD | Delete data alat (admin) | Login admin, csrf_token, id valid | DELETE /api/alats.php?id=X | 200 OK "Data berhasil dihapus" | 200 OK + pesan "Data berhasil dihapus" (id: 2) | Lulus | Screenshot Thunder Client |
+| TC-10 | Validasi Input | POST nama kosong | Login petugas, csrf_token | POST /api/alats.php dengan nama="" | 422 Unprocessable Entity | 422 Unprocessable Entity + pesan "Data tidak valid (Nama wajib, maksimal 100 karakter, jumlah >= 0)" | Lulus | Screenshot Thunder Client |
+| TC-11 | Validasi Input | POST jumlah negatif | Login petugas, csrf_token | POST /api/alats.php dengan jumlah=-5 | 422 Unprocessable Entity | 422 Unprocessable Entity + pesan "Data tidak valid (Nama wajib, maksimal 100 karakter, jumlah >= 0)" | Lulus | Screenshot Thunder Client |
+| TC-12 | Data Kosong/Not Found | GET filter kategori kosong | - | GET /api/alats.php?kategori=TidakAda | 200 OK dengan data=[] | 200 OK + data=[] dan total=0 | Lulus | Screenshot Thunder Client |
+| TC-13 | Gangguan Layanan/API | Database mati | Stop MySQL di Laragon sementara | GET /api/alats.php | 500 + pesan GENERIK (bukan detail SQL error) | | | Screenshot |
+| TC-14 | Input Salah Tambahan (Latihan 1) | POST tanpa CSRF token | Login tapi header X-CSRF-Token sengaja dihapus | POST /api/alats.php | 403 "Permintaan tidak valid" | 403 Forbidden + pesan "Permintaan tidak valid" | Lulus | Screenshot Thunder Client |
+| TC-15 | Keamanan / SQL Injection | Uji injeksi SQL pada parameter pencarian | - | GET /api/alats.php?search=' OR 1=1 -- | 200 OK (query aman / prepared statement, data tidak bocor) | 200 OK + parameter diperlakukan sebagai string literal aman | Lulus | Screenshot Thunder Client |
+| TC-16 | Keamanan / CSRF | POST dengan CSRF token palsu | Login petugas, header X-CSRF-Token diisi acak | POST /api/alats.php dengan token palsu | 403 Forbidden "Permintaan tidak valid" | 403 Forbidden + pesan "Permintaan tidak valid" | Lulus | Screenshot Thunder Client |
