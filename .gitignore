@@ -15,4 +15,6 @@
 .DS_Store
 Thumbs.db
 
+# IDE & database backups
+.vscode/
 database/backup_*.sql

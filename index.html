@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <!DOCTYPE html>
 <html lang="id" data-theme="light">
 <head>
@@ -541,5 +542,193 @@
     })();
   </script>
   <script src="assets/js/app.js"></script>
+=======
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Go Find Your MUA - Direktori dan Sistem Booking Jasa Make Up Artist (MUA) di Tarakan">
+  <title>Go Find Your MUA - Direktori &amp; Booking MUA Tarakan</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header>
+    <a href="#main" style="position: absolute; left: -9999px;">Lewati ke konten utama</a>
+    <div style="text-align: left; margin-bottom: 10px;"></div>
+    <img src="logo-gfym.svg" class="main-logo" alt="Logo Go Find Your MUA">
+    <p>Direktori dan Booking Jasa Make Up Artist (MUA) Terpercaya di Tarakan</p>
+    <nav aria-label="Navigasi utama">
+      <a href="#tentang">Tentang</a>
+      <a href="#daftar-mua">Daftar MUA</a>
+      <a href="#fitur">Fitur Unggulan</a>
+      <a href="#cara-booking">Cara Booking</a>
+      <a href="#kontak">Booking Sekarang</a>
+    </nav>
+    <button id="theme-button" type="button">Ganti Tema</button>
+        Go Find Your MUA adalah platform yang menghubungkan pelanggan dengan Make Up Artist
+        (MUA) terpilih di Tarakan. Setiap MUA yang terdaftar telah dikurasi oleh
+        admin, sehingga pelanggan dapat memilih MUA dengan
+        lebih mudah dan terpercaya, lengkap dengan opsi sewa busana pendukung.
+      </p>
+      <p>
+        <em>Catatan: data MUA pada halaman ini digunakan untuk keperluan tugas
+        akademik Mata Kuliah Pemrograman Web dan merujuk pada akun publik di
+        Instagram sebagai referensi. Informasi lokasi bersifat perkiraan dan hanya digunakan sebagai data contoh untuk keperluan latihan pemrograman.</em>
+      </p>
+    </section>
+
+    <img src="divider-pattern.svg " alt="" style="width: 100%; max-width: 72rem; display: block; margin: 1rem auto;">
+
+<section id="daftar-mua" aria-live="polite">
+  <h2>Daftar MUA Mitra</h2>
+
+  <div class="toolbar" aria-label="Filter MUA">
+    <button type="button" data-filter="Semua">Semua</button>
+    <button type="button" data-filter="Tersedia">Tersedia</button>
+    <button type="button" data-filter="Tidak Tersedia">Tidak Tersedia</button>
+  </div>
+
+  <div>
+    <label for="search-mua">Cari MUA</label>
+    <input id="search-mua" type="search" placeholder="Ketik nama MUA...">
+  </div>
+
+  <div>
+    <label for="limit-mua">Tampilkan maksimal</label>
+    <select id="limit-mua">
+      <option value="1">1 MUA</option>
+      <option value="2">2 MUA</option>
+      <option value="3">3 MUA (semua)</option>
+    </select>
+  </div>
+
+  <div id="mua-list"></div>
+
+  <div id="detail-mua" aria-live="polite"></div>
+</section>
+
+    <section id="fitur">
+      <h2>Fitur Unggulan</h2>
+
+      <article>
+        <h3>Request Tipe Makeup</h3>
+        <p>
+          Saat booking, pelanggan dapat memilih tipe riasan yang diinginkan
+          (natural, bold, pengantin adat, dan lainnya) sebagai permintaan
+          langsung kepada MUA yang dipilih.
+        </p>
+      </article>
+
+      <article>
+        <h3>Ubah Jadwal (Reschedule)</h3>
+        <p>
+          Pelanggan dapat mengajukan perubahan tanggal booking. Permintaan ini
+          akan menunggu konfirmasi dari MUA terkait sebelum jadwal baru
+          dianggap final.
+        </p>
+      </article>
+
+      <article>
+        <h3>Bayar DP di Awal</h3>
+        <p>
+          Pelanggan dapat mengunggah bukti pembayaran DP setelah booking
+          dibuat. Admin akan memverifikasi pembayaran sebelum jadwal
+          dikonfirmasi penuh.
+        </p>
+      </article>
+    </section>
+
+    <section id="cara-booking">
+      <h2>Cara Booking</h2>
+      <ol>
+        <li>Pilih MUA sesuai kebutuhan dan budget dari daftar MUA mitra.</li>
+        <li>Isi form booking dengan tanggal, jenis acara, dan tipe makeup yang diinginkan.</li>
+        <li>Tambahkan sewa busana bila diperlukan.</li>
+        <li>Bayar DP dan unggah bukti pembayaran.</li>
+        <li>Admin akan memverifikasi dan mengonfirmasi jadwal ke pelanggan.</li>
+      </ol>
+    </section>
+
+    <section id="kontak">
+      <h2>Form Booking</h2>
+      <p><small>Field bertanda <strong>*</strong> wajib diisi.</small></p>
+ <form id="booking-form" novalidate>
+  <div>
+    <label for="nama">Nama Lengkap <span aria-hidden="true">*</span></label>
+    <input id="nama" name="nama" type="text" required aria-describedby="error-nama">
+    <small id="error-nama" class="error" aria-live="polite"></small>
+  </div>
+
+  <div>
+    <label for="email">Email <span aria-hidden="true">*</span></label>
+    <input id="email" name="email" type="email" required aria-describedby="error-email">
+    <small id="error-email" class="error" aria-live="polite"></small>
+  </div>
+
+  <div>
+    <label for="telepon">Nomor Telepon/WhatsApp <span aria-hidden="true">*</span></label>
+    <input id="telepon" name="telepon" type="tel" required aria-describedby="error-telepon">
+    <small id="error-telepon" class="error" aria-live="polite"></small>
+  </div>
+
+  <div>
+    <label for="pilih-mua">Pilih MUA <span aria-hidden="true">*</span></label>
+    <select id="pilih-mua" name="pilih_mua" required aria-describedby="error-pilih-mua">
+      <option value="">-- Pilih MUA --</option>
+      <option value="yheen">Yheen Makeup Artist</option>
+      <option value="aurellsekar">Aurell Sekar - MUA Tarakan Kaltara</option>
+      <option value="andisitihajar">Andi Siti Hajar Makeup &amp; Gown</option>
+    </select>
+    <small id="error-pilih-mua" class="error" aria-live="polite"></small>
+  </div>
+
+  <div>
+    <label for="tipe-makeup">Tipe Makeup yang Diinginkan <span aria-hidden="true">*</span></label>
+    <select id="tipe-makeup" name="tipe_makeup" required aria-describedby="error-tipe-makeup">
+      <option value="">-- Pilih Tipe --</option>
+      <option value="natural">Natural</option>
+      <option value="bold">Bold/Glam</option>
+      <option value="pengantin-adat">Pengantin Adat</option>
+      <option value="lainnya">Lainnya (tulis di catatan)</option>
+    </select>
+    <small id="error-tipe-makeup" class="error" aria-live="polite"></small>
+  </div>
+
+  <div>
+    <label for="tanggal-acara">Tanggal Acara <span aria-hidden="true">*</span></label>
+    <input id="tanggal-acara" name="tanggal_acara" type="date" required aria-describedby="error-tanggal-acara">
+    <small id="error-tanggal-acara" class="error" aria-live="polite"></small>
+  </div>
+
+  <div>
+    <label for="bukti-dp">Bukti Pembayaran DP</label>
+    <input id="bukti-dp" name="bukti_dp" type="file" accept="image/*,.pdf">
+  </div>
+
+  <div>
+    <label for="catatan">Catatan Tambahan</label>
+    <textarea id="catatan" name="catatan" rows="4" maxlength="200"></textarea>
+  </div>
+
+  <p id="form-status" aria-live="polite"></p>
+
+  <button type="submit">Kirim Booking</button>
+</form>
+    </section>
+
+  </main>
+
+  <footer>
+    <a href="https://wa.me/6281234567890">
+    <img src="icon-whatsapp.png" alt="Hubungi Admin Go Find Your MUA via WhatsApp untuk Konsultasi">
+  </a>
+    <p>&copy; 2026 Go Find Your MUA. Proyek individu Mata Kuliah Pemrograman Web.</p>
+</a>
+
+<script type="module" src="js/app.js"></script>
+<script type="module" src="js/testimoni.js"></script>
+>>>>>>> 2d5a1a4b69c9e12d75a0e8961d87a013c8e01a7e
 </body>
 </html>
