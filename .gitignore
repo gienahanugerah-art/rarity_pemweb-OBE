@@ -14,3 +14,5 @@
 # Operating system files
 .DS_Store
 Thumbs.db
+
+database/backup_*.sql

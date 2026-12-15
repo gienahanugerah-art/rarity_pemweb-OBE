@@ -7,14 +7,22 @@ function loadEnv(string $path): void
         throw new RuntimeException('File konfigurasi .env tidak ditemukan.');
     }
 
-    $variables = parse_ini_file($path, false, INI_SCANNER_RAW);
-
-    if ($variables === false) {
+    $lines = file($path, FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES);
+    if ($lines === false) {
         throw new RuntimeException('File konfigurasi .env tidak valid.');
     }
 
-    foreach ($variables as $key => $value) {
-        if (!array_key_exists($key, $_ENV)) {
+    foreach ($lines as $line) {
+        $trimmed = trim($line);
+        if ($trimmed === '' || str_starts_with($trimmed, '#') || !str_contains($trimmed, '=')) {
+            continue;
+        }
+
+        [$key, $value] = explode('=', $trimmed, 2);
+        $key = trim($key);
+        $value = trim($value, " \t\n\r\0\x0B\"'");
+
+        if ($key !== '' && !array_key_exists($key, $_ENV)) {
             $_ENV[$key] = $value;
         }
     }
