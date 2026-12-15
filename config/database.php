@@ -51,4 +51,3 @@ function db(): PDO
         throw new RuntimeException('Gagal terhubung ke database');
     }
 }
-
