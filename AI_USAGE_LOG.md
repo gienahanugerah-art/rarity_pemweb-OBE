@@ -28,3 +28,17 @@ Seluruh saran, kode, dan perintah yang dihasilkan oleh AI telah diperiksa dan di
 
 | 09/09/2026 | Claude | Membuat fitur DOM manipulation (render kartu dinamis), event handling (filter, search, event delegation tombol Detail), dan Web Storage (simpan preferensi tema & limit) untuk Modul 5 | Kode fungsi renderMUA(), event listener filter/search/detail, serta localStorage untuk theme dan limitMUA di js/app.js | Diuji langsung di browser (klik filter, ketik pencarian, klik Detail, ganti tema+reload, ganti limit+reload) dan dicek Console tidak ada error; sempat menemukan error karena elemen HTML belum lengkap, ditelusuri dan diperbaiki sendiri. |
 | 09/09/2026 | Claude | Membantu troubleshooting merge conflict saat git push ditolak (rejected) | Panduan langkah git pull, identifikasi conflict pada index.html, dan cara menyelesaikannya secara manual | Conflict diselesaikan sendiri dengan memilih versi terbaru proyek, dikonfirmasi berhasil lewat git commit dan git push yang sukses (dc7ba7f). |
+---
+
+### Cara Menangani Konflik `index.html`
+Buka `index.html` di VS Code, cari blok penanda konflik (`<<<<<<< HEAD`, `=======`, `>>>>>>> 2d5a1a4b69c9e12d75a0e8961d87a013c8e01a7e`), lalu pilih **Accept Current Change** (versi `HEAD` yang sudah ada tombol `login admin` dan tampilan beranda yang kamu uji di InfinityFree). Pastikan sudah tidak ada lagi baris `<<<`, `===`, atau `>>>` di file mana pun.
+
+---
+
+### Finalisasi Commit & Push ke `main`
+Setelah `.gitignore`, `README.md`, dan `index.html` disimpan bersih, jalankan perintah ini di terminal:
+
+```powershell
+git add .gitignore README.md index.html
+git commit -m "chore: resolve merge conflicts and finalize OBE 14 main branch"
+git push -u origin main
